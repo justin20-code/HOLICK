@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <title>HOLICK | Performance & Learning</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- HOLICK PUBLIC LANDING PAGE -->
+<section class="landing-page" id="landing-page">
+
+  <header class="landing-header">
+    <div class="landing-brand">
+      <span class="landing-logo">H</span>
+      <span>HOLICK</span>
+    </div>
+
+    <a href="#dashboard" class="landing-login" id="enterHolickTop">
+      Enter HOLICK
+    </a>
+  </header>
+
+  <main class="landing-content">
+
+    <p class="landing-tag">PERFORMANCE. KNOWLEDGE. INSIGHT.</p>
+
+    <h1>
+      Make smarter decisions<br>
+      through <span>data and learning.</span>
+    </h1>
+
+    <p class="landing-description">
+      HOLICK brings sports performance analysis, probability education
+      and interactive learning together in one platform.
+    </p>
+
+    <a href="#dashboard" class="landing-button" id="enterHolick">
+      Explore HOLICK <span>→</span>
+    </a>
+
+    <div class="landing-features">
+      <div class="landing-feature">
+        <span>01</span>
+        <h3>Sports Centre</h3>
+        <p>Explore team performance and historical statistics.</p>
+      </div>
+
+      <div class="landing-feature">
+        <span>02</span>
+        <h3>Probability Lab</h3>
+        <p>Understand probability through interactive examples.</p>
+      </div>
+
+      <div class="landing-feature">
+        <span>03</span>
+        <h3>Learning Hub</h3>
+        <p>Build knowledge with guided lessons and activities.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="landing-footer">
+    HOLICK — PERFORMANCE &amp; LEARNING
+  </footer>
+
+</section>
+<!-- END HOLICK PUBLIC LANDING PAGE -->
+
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+   
+<a class="brand" href="#dashboard" data-page="dashboard">
+
+  <span class="brand-mark">
+    <svg viewBox="0 0 64 64" aria-label="HOLICK logo">
+      <path
+        d="M13 8 H25 V26 H39 V8 H51 V56 H39 V38 H25 V56 H13 Z"
+        fill="#E5E7EB"
+      />
+      <ellipse
+        cx="32" cy="32" rx="29" ry="10"
+        fill="none"
+        stroke="#6C3BFF"
+        stroke-width="4"
+        transform="rotate(-25 32 32)"
+      />
+    </svg>
+  </span>
+
+  <span class="brand-text">
+    <strong>HOLICK</strong>
+    <small>PERFORMANCE &amp; LEARNING</small>
+  </span>
+
+</a>
+
+    <p class="menu-caption">MAIN MENU</p>
+    <nav class="nav-menu">
+      <a class="nav-link active" href="#dashboard" data-page="dashboard"><span>⌂</span> Dashboard</a>
+      <a class="nav-link" href="#sports" data-page="sports"><span>◎</span> Sports Centre</a>
+      <a class="nav-link" href="#probability" data-page="probability"><span>◉</span> Probability Lab</a>
+      <a class="nav-link" href="#learning" data-page="learning"><span>✧</span> Learning Hub</a>
+      <a class="nav-link" href="#settings" data-page="settings"><span>⚙</span> Settings</a>
+    </nav>
+
+    <div class="sidebar-foot">
+      <span class="status-dot"></span>
+      <span>Workspace ready</span>
+      <small>HOLICK Educational Edition</small>
+    </div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <div class="topbar-left">
+         <button class="mobile-menu" id="mobile-menu" aria-label="Open menu">
+           ☰
+         </button>
+        <div>
+          <p class="overline">YOUR HOLICK WORKSPACE</p>
+          <h2 id="page-title">Dashboard</h2>
+          <p id="page-subtitle">Your performance and learning overview.</p>
+        </div>
+      </div>
+      <div class="user-chip">
+        <span class="avatar">H</span>
+        <span id="profile-name">HOLICK USER</span>
+      </div>
+    </header>
+
+    <!-- PAGE 1: DASHBOARD -->
+    <section id="dashboard" class="page active-page">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">WELCOME TO HOLICK</span>
+          <h1>Make better sense<br>of <em>data.</em></h1>
+          <p>Explore sports performance, understand statistics and build confidence with simple tools.</p>
+          <button class="btn btn-primary" data-go="sports">Explore Sports Centre →</button>
+        </div>
+        <div class="hero-art"><div class="hero-symbol">H<span>.</span></div></div>
+      </div>
+
+      <div class="section-head">
+        <div><p class="overline">YOUR OVERVIEW</p><h3>Workspace summary</h3></div>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card"><span class="stat-icon">◎</span><p>Sports available</p><strong>Football & Basketball</strong><small>available leagues and teams</small></article>
+        <article class="stat-card"><span class="stat-icon">◉</span><p>Probability tools</p><strong>Ready</strong><small>Explore your own datasets</small></article>
+        <article class="stat-card"><span class="stat-icon">✧</span><p>Learning topics</p><strong>3</strong><small>FlyX, Aviator and Mentor</small></article>
+        <article class="stat-card"><span class="stat-icon">▤</span><p>Your reports</p><strong id="dash-count">0</strong><small>Saved practice values</small></article>
+      </div>
+
+      <div class="section-head"><div><p class="overline">QUICK ACCESS</p><h3>Where would you like to go?</h3></div></div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon green">◎</div><h3>Sports Centre</h3>
+          <p>Choose a country, league and team to review available past match results.</p>
+          <button class="text-button" data-go="sports">Open Sports Centre →</button>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon purple">◉</div><h3>Probability Lab</h3>
+          <p>Explore averages, ranges and how probability works.</p>
+          <button class="text-button" data-go="probability">Open Probability Lab →</button>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon blue">✧</div><h3>Learning Hub</h3>
+          <p>Understand randomness, uncertainty and common probability mistakes.</p>
+          <button class="text-button" data-go="learning">Open Learning Hub →</button>
+        </article>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title"><div><span class="panel-kicker">HOLICK NOTE</span><h3>Understand the information</h3></div></div>
+        <p class="muted">HOLICK is an educational analytics workspace. Historical statistics describe recorded past events; they do not guarantee what will happen next.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 2: SPORTS CENTRE -->
+    <section id="sports" class="page">
+      <div class="page-intro">
+        <p class="overline">SPORTS PERFORMANCE</p>
+        <h1>Sports Centre</h1>
+        <p>Select a country, league and club. HOLICK will look up available past match records and summarise the results.</p>
+      </div>
+
+      <div class="notice">
+        <strong>About the data</strong>
+        <p>Match information is requested from TheSportsDB. The amount of historical data available depends on the provider's current free-tier limits. HOLICK will show when results cannot be retrieved rather than inventing statistics.</p>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">
+          <div><span class="panel-kicker">TEAM SELECTOR</span><h3>Choose a team to analyse</h3></div>
+          <span class="pill">Football</span>
+        </div>
+
+        <div class="form-grid">
+          
+<div class="sports-filters">
+  <label>Sport
+    <select id="sports-type">
+      <option value="football">Football</option>
+      <option value="basketball">Basketball</option>
+    </select>
+  </label>
+
+  <label>Country
+    <select id="sports-country">
+      <option value="England">England</option>
+      <option value="Spain">Spain</option>
+      <option value="Germany">Germany</option>
+      <option value="Italy">Italy</option>
+      <option value="France">France</option>
+      <option value="Netherlands">Netherlands</option>
+      <option value="Portugal">Portugal</option>
+    </select>
+  </label>
+
+  <label>League
+    <select id="sports-league"></select>
+  </label>
+
+  <label class="full-span">Team
+    <select id="sports-team"></select>
+  </label>
+</div>
+
+
+        <button class="btn btn-primary" id="analyse-team">Analyse past performance</button>
+        <p id="sports-message" class="helper-message" aria-live="polite">Choose a league and team to begin.</p>
+      </div>
+
+      <div class="stats-grid sports-metrics" id="sports-metrics">
+        <article class="stat-card"><p>Matches found</p><strong id="match-count">—</strong><small>Records returned by provider</small></article>
+        <article class="stat-card"><p>Wins</p><strong id="team-wins">—</strong><small>In returned records</small></article>
+        <article class="stat-card"><p>Draws</p><strong id="team-draws">—</strong><small>In returned records</small></article>
+        <article class="stat-card"><p>Losses</p><strong id="team-losses">—</strong><small>In returned records</small></article>
+      </div>
+
+      <div class="two-column">
+        <article class="panel">
+          <span class="panel-kicker">PERFORMANCE SUMMARY</span>
+          <h3 id="sports-team-title">Select a team</h3>
+          <div id="sports-summary" class="sports-summary muted">Your team's available match summary will appear here.</div>
+        </article>
+        <article class="panel">
+          <span class="panel-kicker">RECENT MATCHES</span>
+          <h3>Past results</h3>
+          <div id="sports-history" class="history-list">
+            <p class="muted">No match records loaded yet.</p>
+          </div>
+        </article>
+      </div>
+      <p class="tiny-note">Sports results are descriptive historical records, not predictions or recommendations.</p>
+    </section>
+
+    <!-- PAGE 3: PROBABILITY LAB -->
+    <section id="probability" class="page">
+      <div class="page-intro">
+        <p class="overline">STATISTICS WORKSPACE</p>
+        <h1>Probability Lab</h1>
+        <p>Use simple tools to understand data, averages and observed percentages.</p>
+      </div>
+
+      <div class="two-column">
+        <article class="panel">
+          <span class="panel-kicker">PROBABILITY</span>
+          <h3>Observed percentage calculator</h3>
+          <p class="muted">Calculate the percentage of times an event occurred in a set of observations.</p>
+          <div class="form-grid">
+            <label>Times it occurred<input type="number" id="successfulOutcomes" min="0" step="1" placeholder="e.g. 12"></label>
+            <label>Total observations<input type="number" id="totalOutcomes" min="1" step="1" placeholder="e.g. 30"></label>
+          </div>
+          <button class="btn btn-primary full-width" id="calculateProbability">Calculate percentage</button>
+          <div id="probabilityResult" class="result-panel" aria-live="polite">Your result will appear here.</div>
+        </article>
+
+        <article class="panel">
+          <span class="panel-kicker">DATASET</span>
+          <h3>Explore sample data</h3>
+          <label class="stack-label">Choose a dataset
+            <select id="dataset-select">
+              <option value="sampleA">Sample dataset A</option>
+              <option value="sampleB">Sample dataset B</option>
+              <option value="custom">My own dataset</option>
+            </select>
+          </label>
+          <div class="input-action">
+            <input type="number" id="lab-input" step="any" placeholder="Enter a number">
+            <button class="btn btn-primary" id="lab-add">Add value</button>
+          </div>
+          <div class="button-row">
+            <button class="btn btn-outline" id="lab-clear">Clear my data</button>
+            <button class="btn btn-outline" id="export-data">Export CSV</button>
+          </div>
+          <p id="lab-message" class="helper-message" aria-live="polite">Sample data is ready.</p>
+        </article>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card"><p>Number of values</p><strong id="lab-count">0</strong></article>
+        <article class="stat-card"><p>Mean</p><strong id="lab-mean">—</strong></article>
+        <article class="stat-card"><p>Median</p><strong id="lab-median">—</strong></article>
+        <article class="stat-card"><p>Standard deviation</p><strong id="lab-deviation">—</strong></article>
+      </div>
+
+      <div class="two-column">
+        <article class="panel"><span class="panel-kicker">DATA VISUALISATION</span><h3>Distribution</h3><div id="lab-distribution" class="distribution"></div></article>
+        <article class="panel"><span class="panel-kicker">YOUR DATA</span><h3>Recent values</h3><div id="lab-history" class="history-list"></div></article>
+      </div>
+    </section>
+
+    <!-- PAGE 4: LEARNING HUB -->
+   
+<!-- PAGE 4: LEARNING HUB -->
+
+<section id="learning" class="page">
+
+  <div class="page-intro">
+    <h1>Learning Hub</h1>
+    <p>Explore lessons, understand probability and build your knowledge.</p>
+  </div>
+
+  <div class="tab-row">
+    <button class="tab-button active" data-tab="flyx-content">FlyX</button>
+    <button class="tab-button" data-tab="aviator-content">Aviator</button>
+    <button class="tab-button" data-tab="mentor-content">Mentor</button>
+  </div>
+
+  <!-- FLYX -->
+  <div id="flyx-content" class="learning-tab active-tab">
+
+    <div class="notice">
+      <strong>Learning notice:</strong>
+      These lessons explain probability and randomness. They do not predict
+      game outcomes or provide betting strategies.
+    </div>
+
+    <h2>FlyX Lessons</h2>
+    <p>Select any topic to jump directly to its explanation.</p>
+
+    <div class="lesson-grid">
+      <a class="lesson-card lesson-link" href="#flyx-lesson-1">
+        <h3>1. Understanding Multipliers</h3>
+        <p>Learn what multipliers represent.</p>
+        <small>Read explanation →</small>
+      </a>
+
+      <a class="lesson-card lesson-link" href="#flyx-lesson-2">
+        <h3>2. Understanding Randomness</h3>
+        <p>Discover how random outcomes work.</p>
+        <small>Read explanation →</small>
+      </a>
+
+      <a class="lesson-card lesson-link" href="#flyx-lesson-3">
+        <h3>3. Delayed Outcomes</h3>
+        <p>Understand why waiting does not guarantee a result.</p>
+        <small>Read explanation →</small>
+      </a>
+
+      <a class="lesson-card lesson-link" href="#flyx-lesson-4">
+        <h3>4. Historical Frequencies</h3>
+        <p>Learn how to interpret past observations.</p>
+        <small>Read explanation →</small>
+      </a>
+
+      <a class="lesson-card lesson-link" href="#flyx-lesson-5">
+        <h3>5. Sample Size and Reliability</h3>
+        <p>Understand why larger samples matter.</p>
+        <small>Read explanation →</small>
+      </a>
+
+      <a class="lesson-card lesson-link" href="#flyx-lesson-6">
+        <h3>6. Recognising False Patterns</h3>
+        <p>Learn why patterns can be misleading.</p>
+        <small>Read explanation →</small>
+      </a>
+    </div>
+
+    <h2>Lesson Explanations</h2>
+
+    <article class="panel" id="flyx-lesson-1">
+      <h3>1. Understanding Multipliers</h3>
+      <p>A multiplier is a number that represents how many times an original value is increased.</p>
+      <p>For example, a multiplier of 2 means twice the starting value. A multiplier of 5 means five times the starting value.</p>
+      <p>Understanding what a multiplier means mathematically does not tell us what a future random outcome will be.</p>
+      <a href="#flyx-content">↑ Back to FlyX topics</a>
+    </article>
+
+    <article class="panel" id="flyx-lesson-2">
+      <h3>2. Understanding Randomness</h3>
+      <p>A random outcome is an outcome that cannot be reliably known in advance.</p>
+      <p>Random events may produce different results even when the same process is repeated.</p>
+      <p>Observing previous results does not automatically reveal the next result.</p>
+      <a href="#flyx-content">↑ Back to FlyX topics</a>
+    </article>
+
+    <article class="panel" id="flyx-lesson-3">
+      <h3>3. Delayed Outcomes</h3>
+      <p>A delayed outcome is an event that has not occurred yet.</p>
+      <p>Waiting longer does not necessarily make a particular random result more likely.</p>
+      <p>This is an important concept when studying independent random events.</p>
+      <a href="#flyx-content">↑ Back to FlyX topics</a>
+    </article>
+
+    <article class="panel" id="flyx-lesson-4">
+      <h3>4. Historical Frequencies</h3>
+      <p>Historical frequency describes how often something happened in a recorded group of observations.</p>
+      <p>For example, if an event appeared 9 times in 10 observations, its observed frequency was 90% in that sample.</p>
+      <p>This does not mean the event is guaranteed to happen again or that the next outcome has a 90% probability.</p>
+      <a href="#flyx-content">↑ Back to FlyX topics</a>
+    </article>
+
+    <article class="panel" id="flyx-lesson-5">
+      <h3>5. Sample Size and Reliability</h3>
+      <p>A sample is a collection of observations used to study something.</p>
+      <p>A small sample can be misleading because unusual results may occur by chance.</p>
+      <p>Larger samples often provide more useful information, although they still cannot guarantee future outcomes.</p>
+      <a href="#flyx-content">↑ Back to FlyX topics</a>
+    </article>
+
+    <article class="panel" id="flyx-lesson-6">
+      <h3>6. Recognising False Patterns</h3>
+      <p>People sometimes see patterns in results that are actually random.</p>
+      <p>For example, several similar outcomes appearing in a row does not necessarily mean that the next outcome will be different.</p>
+      <p>Always distinguish between a real statistical relationship and a pattern that may have happened by chance.</p>
+      <a href="#flyx-content">↑ Back to FlyX topics</a>
+    </article>
+
+    <div class="panel">
+      <h3>FlyX Knowledge Check</h3>
+      <p>Does observing several previous results guarantee the next random outcome?</p>
+      <div class="quiz-actions">
+        <button data-flyx-quiz="yes">Yes</button>
+        <button data-flyx-quiz="no">No</button>
+      </div>
+      <p id="flyx-quiz-feedback" aria-live="polite"></p>
+    </div>
+
+  </div>
+
+  <!-- AVIATOR -->
+  <div id="aviator-content" class="learning-tab">
+
+    <div class="notice">
+      <strong>Learning notice:</strong>
+      This section is for educational probability learning only.
+      It does not forecast crash times or recommend betting decisions.
+    </div>
+
+    <h2>Aviator Lessons</h2>
+    <p>Select a topic to jump to its explanation.</p>
+
+    <div class="lesson-grid">
+      <a class="lesson-card lesson-link" href="#aviator-lesson-1">
+        <h3>1. How Random Outcomes Work</h3>
+        <p>Explore randomness and uncertainty.</p>
+        <small>Read explanation →</small>
+      </a>
+
+      <a class="lesson-card lesson-link" href="#aviator-lesson-2">
+        <h3>2. Understanding Distributions</h3>
+        <p>Learn about groups of possible results.</p>
+        <small>Read explanation →</small>
+      </a>
+
+      <a class="lesson-card lesson-link" href="#aviator-lesson-3">
+        <h3>3. Independent Events</h3>
+        <p>Understand separate random events.</p>
+        <small>Read explanation →</small>
+      </a>
+
+      <a class="lesson-card lesson-link" href="#aviator-lesson-4">
+        <h3>4. Streaks and Clusters</h3>
+        <p>Understand repeated outcomes.</p>
+        <small>Read explanation →</small>
+      </a>
+
+      <a class="lesson-card lesson-link" href="#aviator-lesson-5">
+        <h3>5. Probability and Sample Size</h3>
+        <p>Explore probability through examples.</p>
+        <small>Read explanation →</small>
+      </a>
+
+      <a class="lesson-card lesson-link" href="#aviator-lesson-6">
+        <h3>6. Critical Thinking</h3>
+        <p>Evaluate claims about predictions.</p>
+        <small>Read explanation →</small>
+      </a>
+    </div>
+
+    <h2>Lesson Explanations</h2>
+
+    <article class="panel" id="aviator-lesson-1">
+      <h3>1. How Random Outcomes Work</h3>
+      <p>Random outcomes are results that cannot be reliably determined beforehand.</p>
+      <p>A sequence of previous results does not necessarily reveal what will happen next.</p>
+      <a href="#aviator-content">↑ Back to Aviator topics</a>
+    </article>
+
+    <article class="panel" id="aviator-lesson-2">
+      <h3>2. Understanding Distributions</h3>
+      <p>A probability distribution describes the possible values of a random variable and how probabilities are assigned to them.</p>
+      <p>Different distributions describe different kinds of random processes.</p>
+      <p>Studying a distribution is useful for understanding uncertainty, not for predicting an individual game outcome.</p>
+      <a href="#aviator-content">↑ Back to Aviator topics</a>
+    </article>
+
+    <article class="panel" id="aviator-lesson-3">
+      <h3>3. Independent Events</h3>
+      <p>Two events are independent when knowing the result of one does not change the probability of the other.</p>
+      <p>For example, when flipping a fair coin, getting heads once does not make tails more likely on the next flip.</p>
+      <a href="#aviator-content">↑ Back to Aviator topics</a>
+    </article>
+
+    <article class="panel" id="aviator-lesson-4">
+      <h3>4. Streaks and Clusters</h3>
+      <p>A streak is a series of similar outcomes appearing close together.</p>
+      <p>Random processes can naturally produce clusters and repeated results.</p>
+      <p>A streak alone does not prove that a different result is due next.</p>
+      <a href="#aviator-content">↑ Back to Aviator topics</a>
+    </article>
+
+    <article class="panel" id="aviator-lesson-5">
+      <h3>5. Probability and Sample Size</h3>
+      <p>Probability describes how likely an event is under a defined mathematical model.</p>
+      <p>Sample size is the number of observations collected.</p>
+      <p>A small sample may not represent the long-term behaviour of a random process accurately.</p>
+      <a href="#aviator-content">↑ Back to Aviator topics</a>
+    </article>
+
+    <article class="panel" id="aviator-lesson-6">
+      <h3>6. Critical Thinking</h3>
+      <p>Be careful with claims that someone can predict random outcomes with certainty.</p>
+      <p>Ask whether the claim is supported by reliable evidence, a clear method and enough observations.</p>
+      <p>Historical results and confident-sounding predictions do not prove that future results can be known.</p>
+      <a href="#aviator-content">↑ Back to Aviator topics</a>
+    </article>
+
+    <div class="panel">
+      <h3>Probability Knowledge Check</h3>
+      <p>If two events are independent, does the first event determine the second event?</p>
+      <div class="quiz-actions">
+        <button data-aviator-quiz="no">No</button>
+        <button data-aviator-quiz="yes">Yes</button>
+      </div>
+      <p id="aviator-quiz-feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="panel">
+      <h3>Simple Probability Demonstration</h3>
+      <p>Imagine a fair coin being flipped 100 times. Each flip has two equally likely outcomes.</p>
+      <p>This is a general mathematical example, not a simulation or prediction of any game.</p>
+      <button id="runProbabilityDemo">Run Demonstration</button>
+      <p id="probabilityDemoResult" aria-live="polite"></p>
+    </div>
+
+  </div>
+
+  <!-- MENTOR -->
+  <div id="mentor-content" class="learning-tab">
+
+    <h2>HOLICK Mentor</h2>
+    <p>Explore basic questions about probability, learning and understanding statistics.</p>
+
+    <div class="mentor-layout">
+      <div class="panel">
+        <h3>Ask a Learning Question</h3>
+        <div id="chatMessages" class="chat-messages">
+          <div class="chat-bubble">
+            Welcome to HOLICK Mentor. Ask a question about probability,
+            statistics or one of the Learning Hub topics.
+          </div>
+        </div>
+
+        <form id="mentorForm" class="chat-form">
+          <input
+            type="text"
+            id="mentorInput"
+            placeholder="Type your learning question..."
+            autocomplete="off"
+          >
+          <button type="submit">Send</button>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h3>Suggested Questions</h3>
+        <button class="suggestion" type="button">What is probability?</button>
+        <button class="suggestion" type="button">What are independent events?</button>
+        <button class="suggestion" type="button">What is a sample size?</button>
+        <button class="suggestion" type="button">What does randomness mean?</button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+    
+<!-- PAGE 5: SETTINGS + ABOUT -->
+<section id="settings" class="page">
+
+  <div class="page-intro">
+    <p class="overline">YOUR WORKSPACE</p>
+    <h1>Settings & About</h1>
+    <p>Manage your preferences, personalise your workspace and discover HOLICK.</p>
+  </div>
+
+  <!-- PROFILE -->
+  <article class="panel settings-panel">
+    <span class="panel-kicker">01 · PROFILE</span>
+
+    <div class="settings-profile">
+      <div class="profile-avatar">H</div>
+      <div>
+        <h2 id="profile-name">HOLICK USER</h2>
+        <p class="muted">Your personal workspace profile</p>
+      </div>
+    </div>
+
+    <h3>Display name</h3>
+    <p class="muted">Choose the name displayed in your HOLICK workspace.</p>
+
+    <div class="input-action">
+      <input
+        type="text"
+        id="display-name"
+        maxlength="24"
+        placeholder="Enter your display name"
+      >
+      <button class="btn btn-primary" id="save-settings">
+        Save name
+      </button>
+    </div>
+
+    <p id="settings-message" class="helper-message" aria-live="polite">
+      Your settings are saved in this browser.
+    </p>
+  </article>
+
+  <!-- APPEARANCE -->
+  <article class="panel settings-panel">
+    <span class="panel-kicker">02 · APPEARANCE</span>
+    <h3>Workspace appearance</h3>
+    <p class="muted">Choose the appearance that feels comfortable for your workspace.</p>
+
+    <div class="setting-row">
+      <div>
+        <h3>Dark mode</h3>
+        <p class="muted">Switch between dark and light appearance.</p>
+      </div>
+
+      <label class="switch">
+        <input type="checkbox" id="theme-toggle" checked>
+        <span class="switch-slider"></span>
+      </label>
+    </div>
+  </article>
+
+  <!-- NOTIFICATIONS -->
+  <article class="panel settings-panel">
+    <span class="panel-kicker">03 · NOTIFICATIONS</span>
+    <h3>Learning reminders</h3>
+    <p class="muted">
+      Manage whether your browser can allow HOLICK to send learning reminders.
+    </p>
+
+    <div class="setting-row">
+      <div>
+        <h3>Browser notifications</h3>
+        <p class="muted">You control whether permission is granted.</p>
+      </div>
+
+      <label class="switch">
+        <input type="checkbox" id="notification-toggle">
+        <span class="switch-slider"></span>
+      </label>
+    </div>
+
+    <p id="notification-message" class="helper-message" aria-live="polite">
+      Notifications are off.
+    </p>
+  </article>
+
+  <!-- ABOUT -->
+  <article class="panel settings-panel">
+    <span class="panel-kicker">04 · ABOUT HOLICK</span>
+    <h2>One workspace. Three learning areas.</h2>
+
+    <p class="muted">
+      HOLICK is a learning and analytics workspace designed to make
+      information easier to explore and understand.
+    </p>
+
+    <p class="muted">
+      It brings together sports performance summaries, probability
+      tools and educational resources in one interface.
+    </p>
+
+    <div class="about-points">
+      <div>
+        <strong>01</strong>
+        <span>Sports Centre</span>
+        <small>Explore historical team performance.</small>
+      </div>
+
+      <div>
+        <strong>02</strong>
+        <span>Probability Lab</span>
+        <small>Explore data and statistical concepts.</small>
+      </div>
+
+      <div>
+        <strong>03</strong>
+        <span>Learning Hub</span>
+        <small>Build knowledge through educational lessons.</small>
+      </div>
+    </div>
+  </article>
+
+  <!-- PRIVACY -->
+  <article class="panel settings-panel">
+    <span class="panel-kicker">05 · PRIVACY & DATA</span>
+    <h3>How HOLICK handles your information</h3>
+
+    <p class="muted">
+      Your display name, appearance preference and practice dataset
+      are stored locally in this browser.
+    </p>
+
+    <p class="muted">
+      Sports information is requested from an external sports data
+      provider when you use the Sports Centre.
+    </p>
+
+    <p class="muted">
+      This demonstration is not a production account system.
+      Avoid entering private or sensitive information.
+    </p>
+
+    <div class="settings-actions">
+      <button class="btn btn-outline" id="reset-settings">
+        Reset display name
+      </button>
+    </div>
+  </article>
+
+  <!-- PLATFORM INFORMATION -->
+  <article class="panel settings-panel">
+  <span class="panel-kicker">PLATFORM INFORMATION</span>
+  <h3>Built for insight and understanding</h3>
+
+  <p class="muted">
+    HOLICK is a data and learning platform that brings together
+    sports performance analysis, statistical tools and probability
+    education in one connected workspace.
+  </p>
+
+  <p class="muted">
+    The platform is designed to help users explore information,
+    understand trends and make sense of data through clear,
+    accessible tools.
+  </p>
+
+  <div class="about-points">
+    <div><strong>01</strong><span>Sports analytics</span></div>
+    <div><strong>02</strong><span>Statistical tools</span></div>
+    <div><strong>03</strong><span>Learning resources</span></div>
+  </div>
+</article>
+
+    <footer><span>HOLICK © 2026</span><span>Performance & Learning · Educational use</span></footer>
+  </main>
+</div>
+</body>
+</html>
